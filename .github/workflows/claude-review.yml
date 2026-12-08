@@ -25,7 +25,7 @@ jobs:
       # by non-human actor", and since branch protection requires an
       # approving review, dependabot PRs then sit unmergeable until a
       # maintainer triggers a review by hand.
-      allowed-bots: "mctl-claude-remote,github-actions,dependabot"
+      allowed-bots: "mctl-claude-remote,github-actions,dependabot,mctl-lab-bot"
       sensitive-paths: '^src/(services|routes|db|middleware|telegram|qr)/'
       conventions: |
         - Money/ledger integrity: every balance or stock mutation must be a
